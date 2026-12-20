@@ -123,6 +123,10 @@ pnpm smoke:web
 | Lilun Yan | [@Simen111216](https://github.com/Simen111216) | Supabase、治理账本、权限安全与发布工程 |
 | Qiteng Jiang | [@cskunkuncskk](https://github.com/cskunkuncskk) | Web 前端、六角色工作台、教学与成绩体验 |
 
-## 许可
+---
 
-本作品版权归 Haoyu Huang、Lilun Yan、Qiteng Jiang 共同所有，采用 [MIT License](./LICENSE) 开源。
+## License
+
+本项目基于 [MIT](LICENSE) 协议开源。
+
+2026 ©Haoyu Huang, Lilun Yan, Qiteng Jiang All rights reserved.
